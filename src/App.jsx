@@ -19,7 +19,7 @@ const employees = {
     email: "Jiregna.dhaba@coopbankoromiasc.com",
     website: "coopbankoromia.com.et",
     company: "Cooperative Bank of Oromia",
-    photo: "public/photo/Jiregna.jpg.jpg",
+    photo: "public/Jiregna.jpg",
     whatsapp: "251900000000",
     linkedin: "https://linkedin.com"
   },
