@@ -12,14 +12,14 @@ import {
 import "./index.css";
 
 const employees = {
-  lemlem: {
+  jiregna: {
     name: "Jiregna Dhaba",
     title: "Head,Strategic Accounts",
     phone: "+251917361706/+251911827906",
     email: "Jiregna.dhaba@coopbankoromiasc.com",
     website: "coopbankoromia.com.et",
     company: "Cooperative Bank of Oromia",
-    photo: "public/Jiregna.jpg",
+    photo: "public/photo/Jiregna.jpg",
     whatsapp: "251900000000",
     linkedin: "https://linkedin.com"
   },
@@ -31,7 +31,7 @@ function App() {
 
   const slug = window.location.pathname
     .split("/")
-    .filter(Boolean)[0] || "lemlem";
+    .filter(Boolean)[0] || "jiregna";
 
   const person = employees[slug];
 
