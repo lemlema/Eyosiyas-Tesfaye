@@ -5,10 +5,16 @@ import {
   Mail,
   Globe,
   Building2,
-  MessageCircle,
-  Send,
+
   UserPlus
 } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faWhatsapp,
+  faLinkedin,
+  faWeixin,
+  faTelegram
+} from "@fortawesome/free-brands-svg-icons";
 import "./index.css";
 
 const employees = {
@@ -108,19 +114,23 @@ function App() {
           <div><Building2 /><span>{person.company}</span></div>
         </div>
         <div className="socials">
-          <a href={`https://wa.me/${person.whatsapp}`} aria-label="WhatsApp">
-            <MessageCircle />
-          </a>
-          <a href={person.linkedin} aria-label="LinkedIn">
-            <span style={{ fontWeight: "bold", fontSize: "18px" }}>in</span>
-          </a>
-          <a href="https://wechat.com/" aria-label="WeChat">
-  <span style={{ fontWeight: "bold", fontSize: "15px" }}>微信</span>
-</a>
-          <a href="https://t.me/" aria-label="Telegram">
-          
-            <Send />
-          </a>
+          <div className="socials">
+  <a href={`https://wa.me/${person.whatsapp}`} aria-label="WhatsApp">
+    <FontAwesomeIcon icon={faWhatsapp} />
+  </a>
+
+  <a href={person.linkedin} aria-label="LinkedIn">
+    <FontAwesomeIcon icon={faLinkedin} />
+  </a>
+
+  <a href="https://wechat.com/" aria-label="WeChat">
+    <FontAwesomeIcon icon={faWeixin} />
+  </a>
+
+  <a href="https://t.me/" aria-label="Telegram">
+    <FontAwesomeIcon icon={faTelegram} />
+  </a>
+</div>
         </div>
 
         <button className="save" onClick={saveContact}>

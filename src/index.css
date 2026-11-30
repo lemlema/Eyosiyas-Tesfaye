@@ -6,6 +6,7 @@
 
 body {
   margin: 0;
+  padding: 0;
   font-family: Arial, sans-serif;
   background: #ffffff;
   color: #101828;
@@ -23,16 +24,16 @@ body {
   width: 100%;
   max-width: 450px;
   background: white;
-  border-radius: 22px;
+  border-radius: 15px;
   overflow: hidden;
   text-align: center;
   box-shadow: 0 8px 35px rgba(0, 0, 0, 0.10);
-  padding-bottom: 15px;
+  padding-bottom: 10px;
 }
 
 /* Gradient header */
 .cover {
-  height: 382px;
+  height: 360px;
   background: linear-gradient(
     to bottom,
     #00adef 0%,
@@ -46,7 +47,7 @@ body {
 .profile {
   position: relative;
   margin-top: -322px;
-  padding: 0 20px;
+  padding: 0 10px;
   color: white;
 }
 
@@ -64,14 +65,14 @@ body {
   justify-content: center;
   background: #e0f4fc;
   color: #0079b5;
-  font-size: 45px;
+  font-size: 35px;
   font-weight: bold;
 }
 
 h1 {
   font-size: 27px;
-  font-weight: 700;
-  margin: 17px 0 10px;
+  font-weight: 600;
+  margin: 15px 0 10px;
   color: white;
 }
 
@@ -93,12 +94,12 @@ h3 {
   justify-content: center;
   align-items: center;
   gap: 24px;
-  margin: 22px 0 0;
+  margin: 20px 0 0;
 }
 
 .quick-actions a {
-  width: 60px;
-  height: 60px;
+  width: 50px;
+  height: 50px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -160,12 +161,12 @@ h3 {
   justify-content: center;
   align-items: center;
   gap: 25px;
-  margin: 28px 0 45px;
+  margin: 15px 0 25px;
 }
 
 .socials a {
-  width: 55px;
-  height: 55px;
+  width: 45px;
+  height: 45px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -189,20 +190,20 @@ h3 {
 
 /* Add contact button */
 .save {
-  width: calc(100% - 60px);
-  min-height: 55px;
+  width: calc(100% - 50px);
+  min-height: 45px;
   margin: 5px auto 10px;
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 8px;
+  gap: 5px;
   background: #000;
   color: white;
   border: none;
-  border-radius: 12px;
+  border-radius: 10px;
   cursor: pointer;
   font-size: 18px;
-  font-weight: 600;
+  font-weight: 500;
   transition: 0.3s ease;
 }
 
