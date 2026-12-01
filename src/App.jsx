@@ -20,13 +20,13 @@ import "./index.css";
 const employees = {
   Eyosiyas: {
     name: "Eyosiyas Tesfaye",
-    title: "Manager,Strategic Accounts",
-    phone: "+251917361706/+251911827906",
-    email: "eyosiyas.tesfaye@coopbankoromiasc.com",
+    title: "Segment Leader,Government and Institutions ",
+    phone: "+251 91 090 0400",
+    email: "Eyosiyas.tesfaye@coopbankoromiasc.com",
     website: "coopbankoromia.com.et",
     company: "Cooperative Bank of Oromia",
-    photo: "photo/Eyosiyas.jpg",
-    whatsapp: "251900000000",
+    photo: "photo/Eyosiyas.png",
+    whatsapp: "+251 91 090 0400",
     linkedin: "https://linkedin.com"
   },
   
