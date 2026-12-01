@@ -18,14 +18,14 @@ import {
 import "./index.css";
 
 const employees = {
-  jiregna: {
-    name: "Jiregna Dhaba",
-    title: "Head,Strategic Accounts",
+  Eyosiyas: {
+    name: "Iyosiyas Tesfaye",
+    title: "Manager,Strategic Accounts",
     phone: "+251917361706/+251911827906",
-    email: "Jiregna.dhaba@coopbankoromiasc.com",
+    email: "eyosiyas.tesfaye@coopbankoromiasc.com",
     website: "coopbankoromia.com.et",
     company: "Cooperative Bank of Oromia",
-    photo: "/photo/Jiregna.jpg",
+    photo: "photo/Eyosiyas.jpg",
     whatsapp: "251900000000",
     linkedin: "https://linkedin.com"
   },
@@ -37,7 +37,7 @@ function App() {
 
   const slug = window.location.pathname
     .split("/")
-    .filter(Boolean)[0] || "jiregna";
+    .filter(Boolean)[0] || "Eyosiyas";
 
   const person = employees[slug];
 
@@ -123,9 +123,7 @@ function App() {
     <FontAwesomeIcon icon={faLinkedin} />
   </a>
 
-  <a href="https://wechat.com/" aria-label="WeChat">
-    <FontAwesomeIcon icon={faWeixin} />
-  </a>
+  
 
   <a href="https://t.me/" aria-label="Telegram">
     <FontAwesomeIcon icon={faTelegram} />
