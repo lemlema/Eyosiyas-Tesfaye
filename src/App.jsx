@@ -20,8 +20,8 @@ import "./index.css";
 const employees = {
   Eyosiyas: {
     name: "Eyosiyas Tesfaye",
-    title: "Segment Leader,Government and Institutions ",
-    phone: "+251 91 090 0400",
+    title: "Segment Leader, Government and Institutions ",
+    phone: "+251 91 090 0400 /+251911337009",
     email: "Eyosiyas.tesfaye@coopbankoromiasc.com",
     website: "coopbankoromia.com.et",
     company: "Cooperative Bank of Oromia",
