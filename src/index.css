@@ -17,12 +17,12 @@ body {
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  padding: 0 15px;
+  padding: 0 12px;
 }
 
 .card {
   width: 100%;
-  max-width: 450px;
+  max-width: 420px;
   background: white;
   border-radius: 15px;
   overflow: hidden;
@@ -33,7 +33,7 @@ body {
 
 /* Gradient header */
 .cover {
-  height: 360px;
+  height: 330px;
   background: linear-gradient(
     to bottom,
     #00adef 0%,
