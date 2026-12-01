@@ -19,7 +19,7 @@ import "./index.css";
 
 const employees = {
   Eyosiyas: {
-    name: "Iyosiyas Tesfaye",
+    name: "Eyosiyas Tesfaye",
     title: "Manager,Strategic Accounts",
     phone: "+251917361706/+251911827906",
     email: "eyosiyas.tesfaye@coopbankoromiasc.com",
@@ -115,17 +115,17 @@ function App() {
         </div>
         <div className="socials">
           <div className="socials">
-  <a href={`https://wa.me/${person.whatsapp}`} aria-label="WhatsApp">
+  <a href={`https://wa.me/${+251910900400}`} aria-label="WhatsApp">
     <FontAwesomeIcon icon={faWhatsapp} />
   </a>
 
-  <a href={person.linkedin} aria-label="LinkedIn">
+  <a href="https://www.linkedin.com/in/eyosiyas-tesfaye-5258aa26b/" aria-label="LinkedIn">
     <FontAwesomeIcon icon={faLinkedin} />
   </a>
 
   
 
-  <a href="https://t.me/" aria-label="Telegram">
+  <a href="https://t.me/Almighty02" aria-label="Telegram">
     <FontAwesomeIcon icon={faTelegram} />
   </a>
 </div>
